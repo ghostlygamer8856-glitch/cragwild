@@ -117,10 +117,10 @@ input[type=text]{height:46px;width:100%;padding:0 14px;background:#071a24;border
 <div id="settings" class="cover scr" hidden><div class="sheet"><header><h2>Settings</h2><button class="x" id="sclose">Done</button></header><div class="tbar" id="stabs"></div><div class="body" id="sbody"></div></div></div>
 <script>
 // If the browser pairs an old cached file with new ones, fetch every file fresh once and restart.
-const CWV='?v=1d067d84';window.cwHeal=async()=>{try{if(Date.now()-(+sessionStorage.cwHeal||0)<12e4)return false;sessionStorage.cwHeal=Date.now()}catch{return false}
+const CWV='?v=b1063bf8';window.cwHeal=async()=>{try{if(Date.now()-(+sessionStorage.cwHeal||0)<12e4)return false;sessionStorage.cwHeal=Date.now()}catch{return false}
 document.getElementById('loading').hidden=false;document.getElementById('loadt').textContent='Getting the latest version';
 await Promise.all([location.pathname,...'alien_life anim arms astral audio base bestiary blocks boss boss_gen cabin cast crabs craft crew decor den_gen dinos dock drift drill drillmodel entities epilogue film fire fish fishing flair fleet flesh folk forage gen gen_town glow gore habitat hero hud hull_model hullkit hush isle_gen isles journal keeps keeps_gen kraken leviathan lightgrid limbs look magic main maw menus mods modules moments news night nodes ocean ondrel pack_beasts pack_dive pack_ember pack_fire pack_habitat pack_isles pack_keep pack_kraken pack_larder pack_magic pack_node pack_ocean pack_quarry pack_scan pack_sea pack_shell pack_silk pack_sky pack_storm pack_town packs photo prologue render reptiles rig ripple rope salvage scan scenes_gen sealife sense shaders sheet shells ship_gen shoals shore sight silk silly skylife skywhale slate souls soundkit spider stage_list stages stride stride_gen strider strider_model suitlook suits tame tempest terror textures texwork tides town town_words tutor ui vfx vitals wares whale worker world'.split(' ').map(n=>'js/'+n+'.js'+CWV)].map(u=>fetch(u,{cache:'reload'}).catch(()=>0)));location.reload();return true};
 addEventListener('error',e=>{if(!window.cwUp&&(e.message||e.target?.tagName==='SCRIPT'))cwHeal()},true);
 </script>
-<script type="module" src="js/main.js?v=1d067d84"></script>
+<script type="module" src="js/main.js?v=b1063bf8"></script>
 </body></html>
