@@ -378,6 +378,7 @@ void main(){if(gl_FragCoord.z>TX(uDepth,gl_FragCoord.xy/uRes).r)discard;vec3 e=u
  else c*=em*(.35+1.6*run);
  o=vec4(c*att*vE.y*nr,1.);
 #else
+ if(p>7.5){vec3 a=abs(vO),f=abs(fract(vQ*8.)-.5),w=fwidth(vQ)*8.+.02;float hi=max(a.x,max(a.y,a.z));vec3 l=smoothstep(.5-w-.05,vec3(.5),f)*step(a,vec3(hi-.02));float gr=max(l.x,max(l.y,l.z)),lo=min(a.x,min(a.y,a.z)),m=a.x+a.y+a.z-hi-lo,ed=smoothstep(.07,0.,.5-m),sc=pow(.5+.5*sin(vP.y*26.-uTime*7.),6.);o=vec4(c*(.42+gr*.75+ed*1.1+sc*.45+rim*.5+em),clamp(.26+gr*.4+ed*.5+sc*.18+rim*.3+em*.2,0.,1.)*vE.y);return;}
  if(p>6.5){vec3 a=abs(vO);float hi=max(a.x,max(a.y,a.z)),lo=min(a.x,min(a.y,a.z)),m=a.x+a.y+a.z-hi-lo,w=fwidth(m)*1.6+.0004,ed=smoothstep(w,0.,.5-m),sc=pow(.5+.5*sin(vP.y*5.-uTime*6.),12.);o=vec4(c*(ed*(1.1+em)+.14+sc*.8+rim*.35),clamp(ed*.85+.07+sc*.3+rim*.12,0.,1.)*vE.y*smoothstep(.5,2.,d));return;}
  if(p<.5)c*=.15+em;
  else if(p<1.5){float pit=smoothstep(.34,.5,a2),cr=smoothstep(.035,.0,abs(a1-.5));c*=(.04+em*.36)*(.2+.8*pit)*(.45+1.*a3)*(1.-.7*cr)*(.12+.88*df)+rim*.12;c+=vec3(.3,1.,.88)*(pu*(.3+.4*a2)+cr*.03);}

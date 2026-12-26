@@ -1,4 +1,4 @@
-import{skin as a}from"./sheet.js?v=8078c105";a(`
+import{skin as a}from"./sheet.js?v=b582f613";a(`
 body #base{bottom:max(4px,calc(var(--sb) - 16px));width:min(420px,calc(100vw - 20px))}
 body #hot{margin:0;padding:0;gap:4px;background:none;clip-path:none}
 body #hot .slot{background:rgba(8,44,60,.5);box-shadow:inset 0 0 0 1px rgba(150,236,255,.22)}body #hot .slot.full{background:rgba(8,44,60,.72)}body #hot .slot.on{transform:translateY(-3px);background:linear-gradient(rgba(255,208,140,.92),rgba(255,169,63,.92))}body #hot .slot b{font-size:13px}

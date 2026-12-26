@@ -1,1 +1,1 @@
-import"./boss_gen.js?v=8078c105";import"./scenes_gen.js?v=8078c105";
+import"./boss_gen.js?v=b582f613";import"./scenes_gen.js?v=b582f613";
